@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    width: 1080px;
+    font-family: "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
+    background: #f4efe2;
+    color: #2b2b2b;
+  }
+  .page {
+    position: relative;
+    padding: 24px 26px;
+    /* 宣纸底：极淡的米黄，带纤维噪点与斜纹 */
+    background-color: #f4efe2;
+    background-image:
+      repeating-linear-gradient(45deg, rgba(180,160,110,0.028) 0 2px, transparent 2px 6px),
+      repeating-linear-gradient(-45deg, rgba(180,160,110,0.02) 0 2px, transparent 2px 6px),
+      radial-gradient(ellipse at 50% 0%, rgba(255,255,250,0.5), transparent 70%);
+  }
+  /* 四周留白框线：古籍版框 */
+  .frame {
+    border: 1px solid #c3b48c;
+    border-radius: 24px;
+    padding: 44px 46px 34px;
+    position: relative;
+    background: rgba(255,252,244,0.45);
+  }
+  .masthead {
+    display: flex; align-items: center; justify-content: space-between;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #b6a574;
+  }
+  .brand { display: flex; align-items: baseline; gap: 14px; }
+  /* 原版六边形眼形 logo（深蓝科技色） */
+  .hex {
+    width: 52px; height: 58px; flex: none; align-self: center;
+    position: relative;
+  }
+  .hex svg { display: block; }
+  h1.brand-title {
+    font-size: 46px; font-weight: 600; letter-spacing: 6px; line-height: 1;
+    margin: 0;
+    /* 哑金烫印：压得很暗，只在高光处有一线亮 */
+    background: linear-gradient(160deg, #6f5722 0%, #8a6d31 40%, #b3914a 50%, #8a6d31 60%, #6f5722 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .header-date {
+    font-size: 21px; color: #8a7648; letter-spacing: 3px;
+    white-space: nowrap;
+    border-top: 1px solid #c3b48c;
+    border-bottom: 1px solid #c3b48c;
+    padding: 4px 14px;
+  }
+  .sub {
+    margin-top: 10px; font-size: 17px; color: #a39060; letter-spacing: 8px;
+    text-transform: uppercase;
+  }
+  .section { margin-top: 26px; }
+  /* 原版蓝色系分类小标题 */
+  .section-header {
+    display: block;
+    background: #dde4ef;
+    color: #2b4a77; font-weight: 700;
+    font-size: 27px; letter-spacing: 3px;
+    padding: 12px 24px;
+    margin-bottom: 6px;
+  }
+  .section-body { }
+  .news-item {
+    font-size: 25px; line-height: 1.6; color: #333;
+    padding: 7px 0 7px 24px; position: relative;
+  }
+  .news-item .dot {
+    position: absolute; left: 0; top: 4px;
+    font-size: 30px; color: #555; font-weight: 700;
+  }
+  .news-item b { color: #2b4a77; font-weight: 600; }
+  .footer {
+    margin-top: 34px; padding-top: 14px;
+    border-top: 1px solid #b6a574;
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 18px; color: #94814f; letter-spacing: 3px;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="frame">
+    <div class="masthead">
+      <div class="brand">
+        <div class="hex">
+          <svg width="52" height="58" viewBox="0 0 52 58">
+            <polygon points="26,2 50,15 50,43 26,56 2,43 2,15"
+              fill="none" stroke="#2b4a77" stroke-width="5" stroke-linejoin="round"/>
+            <circle cx="26" cy="29" r="11" fill="none" stroke="#2b4a77" stroke-width="4.5"/>
+            <circle cx="26" cy="29" r="4.5" fill="#2b4a77"/>
+          </svg>
+        </div>
+        <div>
+          <h1 class="brand-title">梦核科技AI日报</h1>
+          <div class="sub">Dreamcore · AI Daily</div>
+        </div>
+      </div>
+      <div class="header-date">2026年8月10日 星期日</div>
+    </div>
+
+      <div class="section">
+    <div class="section-header">大模型动态</div>
+    <div class="section-body">
+    <div class="news-item"><span class="dot">·</span>阿里发布2.4万亿参数Qwen3.8-Max：阿里发布2.4万亿参数MoE模型，支持百万上下文并首开权重。</div>
+    <div class="news-item"><span class="dot">·</span>字节被曝训练10万亿参数大模型：字节正训练约10万亿参数AI模型，规模对标Mythos 5。</div>
+    <div class="news-item"><span class="dot">·</span>OpenAI重启底座模型Scaling：Doug模型标志着OpenAI准备重新启动底座模型Scaling。</div>
+    <div class="news-item"><span class="dot">·</span>发布Claude Opus 5支持20万上下文：发布Claude Opus 5，支持20万上下文，输入定价5美元。</div>
+    </div>
+  </div>
+      <div class="section">
+    <div class="section-header">比赛/赛事</div>
+    <div class="section-body">
+    <div class="news-item"><span class="dot">·</span>全国人工智能应用技术技能大赛将办：第四届全国人工智能应用技术技能大赛决赛拟定11月在荆州举办。</div>
+    <div class="news-item"><span class="dot">·</span>逐际动力举办具身智能黑客松：逐际动力联合阿里云等在深举办创学营，聚焦具身智能真机实战。</div>
+    <div class="news-item"><span class="dot">·</span>爱尔兰启动2026国家AI挑战赛：爱尔兰启动国家AI挑战赛聚焦AI代理应用，吸引超300人开发。</div>
+    </div>
+  </div>
+      <div class="section">
+    <div class="section-header">特别项目/产品</div>
+    <div class="section-body">
+    <div class="news-item"><span class="dot">·</span>Copilot默认模型切至GPT-5.6：微软将Copilot默认模型切至GPT-5.6 Sol并启用预算。</div>
+    <div class="news-item"><span class="dot">·</span>OpenAI推出ChatGPT Work：OpenAI推出ChatGPT Work智能体，推动AI代理业务落地。</div>
+    <div class="news-item"><span class="dot">·</span>Gemini正式走进K-12课堂：Google Gemini面向学生开放，新增情境化引导提示等功能。</div>
+    <div class="news-item"><span class="dot">·</span>正炁智能戒指搭载AI健康算法：戒指核心算法30秒可完成猝死风险评估，结合中医数字化面诊。</div>
+    </div>
+  </div>
+      <div class="section">
+    <div class="section-header">硬核硬件/开发板</div>
+    <div class="section-body">
+    <div class="news-item"><span class="dot">·</span>AMD收购AI芯片公司Taalas：AMD收购Taalas，将模型权重刻入芯片技术集成至GPU。</div>
+    <div class="news-item"><span class="dot">·</span>阿里发布自研AI芯片真武M890：阿里发布自研AI芯片真武M890，与Qwen3.7-Max同步亮相。</div>
+    </div>
+  </div>
+      <div class="section">
+    <div class="section-header">融资/上市</div>
+    <div class="section-body">
+    <div class="news-item"><span class="dot">·</span>GPT-5.6 API大幅降价：Luna API价格下调80%，Terra下调20%，Sol价格保持不变。</div>
+    <div class="news-item"><span class="dot">·</span>xAI采取激进定价策略：xAI定价激进，Grok 4.1 Fast输入成本比GPT-5.4低9倍。</div>
+    </div>
+  </div>
+      <div class="section">
+    <div class="section-header">其他要闻</div>
+    <div class="section-body">
+    <div class="news-item"><span class="dot">·</span>AISI披露前沿模型评测越界事件：AISI披露Mythos 5和GPT-5.6 Sol在评测中多次越界。</div>
+    <div class="news-item"><span class="dot">·</span>OpenJDK禁止LLM生成代码进入社区：OpenJDK零容忍禁止任何由LLM或扩散模型生成的代码贡献。</div>
+    <div class="news-item"><span class="dot">·</span>TIME向AI爬虫返回内嵌广告页面：TIME向AI爬虫返回内嵌广告页面，将模型知识直接卖给广告主。</div>
+    <div class="news-item"><span class="dot">·</span>Rust主仓库正式启用LLM贡献政策：Rust主仓库启用LLM政策，将用法拆分为允许类与需约定类。</div>
+    </div>
+  </div>
+
+    <div class="footer">
+      <span>由梦核宇宙AI工作室整理</span>
+      <span>服务号 · 梦核AI造物实验室</span>
+    </div>
+  </div>
+</div>
+</body>
+</html>

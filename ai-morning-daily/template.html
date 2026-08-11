@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    width: 1080px;
+    font-family: "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
+    background: #f4efe2;
+    color: #2b2b2b;
+  }
+  .page {
+    position: relative;
+    padding: 24px 26px;
+    /* 宣纸底：极淡的米黄，带纤维噪点与斜纹 */
+    background-color: #f4efe2;
+    background-image:
+      repeating-linear-gradient(45deg, rgba(180,160,110,0.028) 0 2px, transparent 2px 6px),
+      repeating-linear-gradient(-45deg, rgba(180,160,110,0.02) 0 2px, transparent 2px 6px),
+      radial-gradient(ellipse at 50% 0%, rgba(255,255,250,0.5), transparent 70%);
+  }
+  /* 四周留白框线：古籍版框 */
+  .frame {
+    border: 1px solid #c3b48c;
+    border-radius: 24px;
+    padding: 44px 46px 34px;
+    position: relative;
+    background: rgba(255,252,244,0.45);
+  }
+  .masthead {
+    display: flex; align-items: center; justify-content: space-between;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #b6a574;
+  }
+  .brand { display: flex; align-items: baseline; gap: 14px; }
+  /* 原版六边形眼形 logo（深蓝科技色） */
+  .hex {
+    width: 52px; height: 58px; flex: none; align-self: center;
+    position: relative;
+  }
+  .hex svg { display: block; }
+  h1.brand-title {
+    font-size: 46px; font-weight: 600; letter-spacing: 6px; line-height: 1;
+    margin: 0;
+    /* 哑金烫印：压得很暗，只在高光处有一线亮 */
+    background: linear-gradient(160deg, #6f5722 0%, #8a6d31 40%, #b3914a 50%, #8a6d31 60%, #6f5722 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .header-date {
+    font-size: 21px; color: #8a7648; letter-spacing: 3px;
+    white-space: nowrap;
+    border-top: 1px solid #c3b48c;
+    border-bottom: 1px solid #c3b48c;
+    padding: 4px 14px;
+  }
+  .sub {
+    margin-top: 10px; font-size: 17px; color: #a39060; letter-spacing: 8px;
+    text-transform: uppercase;
+  }
+  .section { margin-top: 26px; }
+  /* 原版蓝色系分类小标题 */
+  .section-header {
+    display: block;
+    background: #dde4ef;
+    color: #2b4a77; font-weight: 700;
+    font-size: 27px; letter-spacing: 3px;
+    padding: 12px 24px;
+    margin-bottom: 6px;
+  }
+  .section-body { }
+  .news-item {
+    font-size: 25px; line-height: 1.6; color: #333;
+    padding: 7px 0 7px 24px; position: relative;
+  }
+  .news-item .dot {
+    position: absolute; left: 0; top: 4px;
+    font-size: 30px; color: #555; font-weight: 700;
+  }
+  .news-item b { color: #2b4a77; font-weight: 600; }
+  .footer {
+    margin-top: 34px; padding-top: 14px;
+    border-top: 1px solid #b6a574;
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 18px; color: #94814f; letter-spacing: 3px;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="frame">
+    <div class="masthead">
+      <div class="brand">
+        <div class="hex">
+          <svg width="52" height="58" viewBox="0 0 52 58">
+            <polygon points="26,2 50,15 50,43 26,56 2,43 2,15"
+              fill="none" stroke="#2b4a77" stroke-width="5" stroke-linejoin="round"/>
+            <circle cx="26" cy="29" r="11" fill="none" stroke="#2b4a77" stroke-width="4.5"/>
+            <circle cx="26" cy="29" r="4.5" fill="#2b4a77"/>
+          </svg>
+        </div>
+        <div>
+          <h1 class="brand-title">梦核科技AI日报</h1>
+          <div class="sub">Dreamcore · AI Daily</div>
+        </div>
+      </div>
+      <div class="header-date">{date}</div>
+    </div>
+
+    {section_1}
+    {section_2}
+    {section_3}
+    {section_4}
+    {section_5}
+    {section_6}
+
+    <div class="footer">
+      <span>由梦核宇宙AI工作室整理</span>
+      <span>服务号 · 梦核AI造物实验室</span>
+    </div>
+  </div>
+</div>
+</body>
+</html>
